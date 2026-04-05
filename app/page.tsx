@@ -1,65 +1,152 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <main className="min-h-screen bg-gray-100 py-10 px-4">
+      <div className="max-w-4xl mx-auto bg-white shadow-md rounded-lg overflow-hidden">
+        <header className="bg-gray-900 text-white px-8 py-8">
+          <h1 className="text-4xl font-bold">Christopher Zuk</h1>
+          <p className="mt-2 text-sm text-gray-300">
+            Tampa, FL | Business Analytics & Information Systems Student
           </p>
+
+          <div className="mt-3 text-sm text-gray-300 flex flex-col gap-1 sm:flex-row sm:gap-4">
+            <a
+              href="mailto:christopherzuk@gmail.com"
+              className="hover:text-white"
+            >
+              christopherzuk@gmail.com
+            </a>
+            <span>•</span>
+            <a
+              href="https://www.linkedin.com/in/chris-zuk-a22a3427b"
+              className="hover:text-white"
+            >
+              LinkedIn
+            </a>
+            <span>•</span>
+            <a
+              href="https://github.com/CZUK211"
+              className="hover:text-white"
+            >
+              GitHub
+            </a>
+          </div>
+        </header>
+
+        <div className="px-8 py-8">
+          <section className="mb-8">
+            <h2 className="text-xl font-semibold text-gray-900 border-b border-gray-300 pb-2 mb-3">
+              Summary
+            </h2>
+            <p className="text-gray-700 leading-7">
+              I am a Business Analytics and Information Systems student at USF
+              with an interest in coding, business technology, and data. I am
+              currently learning JavaScript, React, and working with tools like
+              Excel and APIs. I am trying to improve my coding skills and gain
+              real experience through projects and internships.
+            </p>
+          </section>
+
+          <section className="mb-8">
+            <h2 className="text-xl font-semibold text-gray-900 border-b border-gray-300 pb-2 mb-3">
+              Education
+            </h2>
+            <div>
+              <h3 className="text-lg font-semibold text-gray-800">
+                University of South Florida
+              </h3>
+              <p className="text-gray-700">
+                B.S. in Business Analytics &amp; Information Systems
+              </p>
+              <p className="text-sm text-gray-500">
+                Expected Graduation: Fall 2026 | GPA: 3.05
+              </p>
+            </div>
+          </section>
+
+          <section className="mb-8">
+            <h2 className="text-xl font-semibold text-gray-900 border-b border-gray-300 pb-2 mb-3">
+              Work Experience
+            </h2>
+
+            <div className="mb-6">
+              <h3 className="text-lg font-semibold text-gray-800">
+                Content Intern — Juneco, Inc.
+              </h3>
+              <p className="text-sm text-gray-500">2025 – Present</p>
+              <ul className="list-disc pl-5 text-gray-700 space-y-1">
+                <li>
+                  Write blogs, website content, and social media posts for
+                  clients.
+                </li>
+                <li>
+                  Work with a team to create content for different industries.
+                </li>
+                <li>Learn how agencies manage branding and digital content.</li>
+              </ul>
+            </div>
+
+            <div className="mb-6">
+              <h3 className="text-lg font-semibold text-gray-800">
+                Tennis Professional — Life Time Fitness
+              </h3>
+              <p className="text-sm text-gray-500">2025 – Present</p>
+              <ul className="list-disc pl-5 text-gray-700 space-y-1">
+                <li>
+                  Coach players of different skill levels in private lessons and
+                  clinics.
+                </li>
+                <li>Help organize scheduling and daily tennis operations.</li>
+                <li>Build communication skills working with members.</li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 className="text-lg font-semibold text-gray-800">
+                Tennis Professional — Hunters Green Country Club
+              </h3>
+              <p className="text-sm text-gray-500">2024 – 2025</p>
+              <ul className="list-disc pl-5 text-gray-700 space-y-1">
+                <li>
+                  Helped run junior clinics, private lessons, and tournaments.
+                </li>
+                <li>Worked with members and staff in daily club operations.</li>
+                <li>Improved leadership and customer service skills.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section className="mb-8">
+            <h2 className="text-xl font-semibold text-gray-900 border-b border-gray-300 pb-2 mb-3">
+              Skills
+            </h2>
+            <div className="grid grid-cols-2 gap-2 text-gray-700">
+              <p>JavaScript</p>
+              <p>React</p>
+              <p>Next.js</p>
+              <p>HTML</p>
+              <p>CSS</p>
+              <p>Tailwind CSS</p>
+              <p>Microsoft Excel</p>
+              <p>Data Analysis</p>
+            </div>
+          </section>
+
+          <section>
+            <h2 className="text-xl font-semibold text-gray-900 border-b border-gray-300 pb-2 mb-3">
+              Projects
+            </h2>
+            <ul className="list-disc pl-5 text-gray-700 space-y-1">
+              <li>Built beginner web apps using JavaScript and APIs in class.</li>
+              <li>Created interactive forms and dashboards for assignments.</li>
+              <li>Practicing React and Next.js for front-end development.</li>
+            </ul>
+          </section>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+
+        <footer className="bg-gray-50 px-8 py-4 text-sm text-gray-500 text-center">
+          Built using Next.js and Tailwind CSS
+        </footer>
+      </div>
+    </main>
   );
 }
