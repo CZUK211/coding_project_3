@@ -1,4 +1,4 @@
-Coding Project 02 by Chris Zuk
+Coding Project 03 by Chris Zuk
 
 This is a basic product dashboard built using JavaScript and fetch.
 
